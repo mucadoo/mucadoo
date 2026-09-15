@@ -6,7 +6,7 @@
 
   <p>
     Curious by nature, <strong>precise by choice</strong>.<br>
-    11+ years building systems that think clearly and interfaces that get out of the way.
+    12+ years building systems that think clearly and interfaces that get out of the way.
   </p>
 
   <!-- Highlights -->
