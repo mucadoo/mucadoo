@@ -2,11 +2,12 @@
 
   <h1>👋 Hi, I'm Samuel Britto (mucadoo)</h1>
   
-  <h3>🚀 Full Stack Engineer | JavaScript • TypeScript • Java • C# • Python</h3>
+  <h3>🚀 Full Stack Engineer · Creative Technologist | R&D</h3>
 
   <p>
     Curious by nature, <strong>precise by choice</strong>.<br>
-    12+ years building systems that think clearly and interfaces that get out of the way.
+    12+ years building systems that think clearly and interfaces that get out of the way.<br>
+    Independent R&D as a creative technologist: games, tools, and interfaces.
   </p>
 
   <!-- Highlights -->
